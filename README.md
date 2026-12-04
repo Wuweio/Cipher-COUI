@@ -2,7 +2,7 @@
 
 > 当前源码版本：**1.1.9** ｜ 最低支持 **Android 13（API 33）** 
 
-Cipher 是一款纯本地的 Android 加密密码管理器，基于 **COUI 2.1.0** 组件库（Compose）构建。所有数据仅存储在设备本地，无任何网络上传或账号体系。作者：[Wuweio](https://github.com/Wuweio)。
+Cipher 是一款纯本地的 Android 加密密码管理器，基于 **COUI** 组件库（Compose）构建。所有数据仅存储在设备本地，无任何网络上传或账号体系。作者：[Wuweio](https://github.com/Wuweio)。
 
 ## 核心功能
 

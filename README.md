@@ -20,40 +20,6 @@ Cipher 是一款纯本地的 Android 加密密码管理器，基于 **COUI 2.1.0
 
 **安全边界**：主密码负责应用访问验证；密码库由 Android Keystore 密钥加密，两者是独立的密钥派生流程。已 Root 或被恶意控制的系统不属于本应用能够完全防御的威胁模型。请勿把明文 CSV 留在共享目录或网盘中。
 
-## 环境要求
-
-- Android Studio / Gradle，JDK **21**
-- Android SDK Platform **37**、Build Tools **37.0.0**
-- Gradle Wrapper **9.6.1**、Kotlin **2.4.10**、AGP **9.3.1**
-- 首次构建需联网，从 Maven Central 下载 COUI 2.1.0 与 AndroidX 依赖
-
-## 本地构建
-
-1. 克隆或下载本仓库。
-2. 在 Android Studio 中打开项目根目录（即本 README 所在目录）。
-3. 等待 Gradle Sync 完成。
-4. 选择 `app` 运行配置，或在项目根目录执行：
-
-```bash
-./gradlew :app:assembleDebug
-```
-
-Windows PowerShell：
-
-```powershell
-.\gradlew.bat :app:assembleDebug
-```
-
-## 目录结构
-
-```text
-app/                 Android application、Manifest、MainActivity
-shared/              COUI 页面、导航、密码库与加密实现
-  src/androidMain/   Android 实现与 Compose UI
-build.gradle.kts     根构建脚本
-gradle/              Version Catalog（libs.versions.toml）、Gradle Wrapper
-```
-
 ## COUI 依赖
 
 `coui-ui`、`coui-preference`、`coui-icons`、`coui-blur`、`coui-nav`、`coui-squircle`（均为 2.1.0，来自 Maven Central）。

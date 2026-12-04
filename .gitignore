@@ -1,0 +1,21 @@
+# Gradle
+.gradle/
+**/build/
+
+# IDE
+.idea/
+*.iml
+
+# Local machine config
+local.properties
+
+# Build artifacts
+*.apk
+*.aab
+
+# Signing keys
+*.jks
+*.keystore
+
+# OS
+.DS_Store

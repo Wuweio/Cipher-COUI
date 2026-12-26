@@ -1,6 +1,6 @@
 # Cipher · COUI 风格的多设备加密密码管理器 + 系统级填充
 
-> 当前版本：**1.6.6**（`com.cipher.coui`，最低支持 **Android 13 / API 33**）
+> 当前版本：**1.6.7**（`com.cipher.coui`，最低支持 **Android 13 / API 33**）
 
 Cipher 是一款本地优先的 Android 加密密码管理器，基于 **COUI** 组件库（Compose）构建。密码库默认仅保存在设备本地并由 Android Keystore 加密；如需多设备备份与同步，可按需开启端到端加密的 Google Drive 云同步。作者：[Wuweio](https://github.com/Wuweio)。
 
